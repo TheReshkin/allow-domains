@@ -1,3 +1,4 @@
+nftset=/.sentry.io/4#inet#fw4#vpn_domains
 nftset=/.cloudflareinsights.com/4#inet#fw4#vpn_domains
 nftset=/.torrindex.net/4#inet#fw4#vpn_domains
 nftset=/.unhappyweakness.com/4#inet#fw4#vpn_domains
